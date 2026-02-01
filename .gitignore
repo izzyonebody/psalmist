@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+miniforge3/
+miniconda3/
+*.egg-info/
+dist/
+build/
+
+# IDEs and OS
+.vscode/
+.idea/
+*.suo
+*.user
+*.log
+Thumbs.db
+.DS_Store
+
+# sensitive files
+*.pem
+*.key
+secrets.json
+.env
